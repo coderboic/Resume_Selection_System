@@ -1,0 +1,59 @@
+Robert Thompson
+DevOps Engineer
+robert.thompson@email.com
+(555) 345-6789
+987 Infrastructure Blvd, Seattle, WA 98101
+
+PROFESSIONAL SUMMARY
+DevOps engineer with 6 years of experience in cloud infrastructure, CI/CD pipelines, and container orchestration. Expert in automating deployment processes and maintaining high-availability systems.
+
+EXPERIENCE
+
+Senior DevOps Engineer - Amazon Web Services (2020-Present)
+- Designed and maintained cloud infrastructure serving millions of requests daily
+- Implemented CI/CD pipelines reducing deployment time from hours to minutes  
+- Managed Kubernetes clusters with 1000+ nodes across multiple regions
+- Automated monitoring and alerting systems using CloudWatch and Prometheus
+- Led incident response and post-mortem analysis for critical systems
+- Technologies: AWS, Kubernetes, Docker, Terraform, Jenkins, Python, Bash
+
+DevOps Engineer - Microsoft Azure (2018-2020)
+- Built containerized applications and managed Azure Kubernetes Service
+- Developed Infrastructure as Code using Terraform and ARM templates
+- Implemented security best practices and compliance monitoring
+- Collaborated with development teams on application deployment strategies
+- Technologies: Azure, Docker, Terraform, PowerShell, Git, Ansible
+
+System Administrator - Rackspace (2017-2018)
+- Managed Linux servers and network infrastructure
+- Implemented backup and disaster recovery solutions
+- Monitored system performance and optimized resource utilization
+- Technologies: Linux, Bash scripting, MySQL, Apache, Nginx
+
+EDUCATION
+Bachelor of Science in Information Technology - University of Washington (2017)
+- GPA: 3.4/4.0
+- Focus: Network Administration and System Security
+- Capstone: "Automated Server Provisioning Using Cloud Technologies"
+
+SKILLS
+Cloud Platforms: AWS, Microsoft Azure, Google Cloud Platform
+Containerization: Docker, Kubernetes, OpenShift
+Infrastructure as Code: Terraform, CloudFormation, ARM Templates
+CI/CD Tools: Jenkins, GitLab CI, GitHub Actions, Azure DevOps
+Monitoring: Prometheus, Grafana, CloudWatch, Datadog
+Scripting: Python, Bash, PowerShell, Groovy
+Configuration Management: Ansible, Chef, Puppet
+Operating Systems: Linux (Ubuntu, CentOS, RHEL), Windows Server
+Version Control: Git, GitHub, GitLab, Bitbucket
+
+CERTIFICATIONS
+- AWS Certified DevOps Engineer - Professional
+- Azure DevOps Engineer Expert
+- Certified Kubernetes Administrator (CKA)
+- Docker Certified Associate
+
+ACHIEVEMENTS
+- Reduced infrastructure costs by 30% through resource optimization
+- Achieved 99.99% uptime for critical production systems
+- Automated deployment processes eliminating manual errors by 95%

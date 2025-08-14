@@ -1,0 +1,64 @@
+Maria Garcia
+Product Manager
+maria.garcia@email.com
+(555) 567-8901
+654 Strategy Ave, Los Angeles, CA 90210
+
+PROFESSIONAL SUMMARY
+Product manager with 7 years of experience leading cross-functional teams and delivering successful digital products. Strong background in agile methodologies and data-driven decision making.
+
+EXPERIENCE
+
+Senior Product Manager - Uber Technologies (2020-Present)
+- Led product strategy for driver onboarding platform used by 100k+ drivers monthly
+- Managed product roadmap and prioritized features based on user research and metrics
+- Collaborated with engineering, design, and data science teams on product development
+- Improved driver conversion rates by 25% through UX optimization and A/B testing
+- Conducted stakeholder management across multiple business units
+
+Product Manager - Airbnb (2018-2020)
+- Managed host tools and analytics dashboard serving 500k+ hosts globally
+- Defined product requirements and user stories for engineering teams
+- Led market research and competitive analysis for new feature development
+- Implemented OKR framework resulting in 40% improvement in team goal achievement
+- Coordinated with legal and compliance teams on regulatory requirements
+
+Associate Product Manager - LinkedIn (2017-2018)
+- Supported product launches for LinkedIn Learning platform
+- Analyzed user engagement data and created insights for product decisions
+- Assisted in agile sprint planning and backlog management
+- Collaborated with UX researchers on user interview analysis
+
+Business Analyst - Consulting Firm (2016-2017)
+- Conducted market analysis and strategic planning for technology clients
+- Created business process documentation and improvement recommendations
+- Presented findings to C-level executives
+
+EDUCATION
+Master of Business Administration - UCLA Anderson School of Management (2016)
+- GPA: 3.7/4.0
+- Concentration: Technology Management and Strategy
+- Leadership Award for outstanding team collaboration
+
+Bachelor of Arts in Economics - UC San Diego (2014)
+- GPA: 3.6/4.0
+- Minor in Computer Science
+- Economics Honor Society member
+
+SKILLS
+Product Management: Roadmap Planning, Feature Prioritization, User Story Writing
+Analytics: SQL, Excel, Tableau, Google Analytics, Mixpanel
+Methodologies: Agile, Scrum, Lean Startup, Design Thinking
+Tools: Jira, Confluence, Figma, Slack, Asana
+Research: User Interviews, A/B Testing, Market Analysis
+Communication: Stakeholder Management, Presentation, Technical Writing
+
+CERTIFICATIONS
+- Certified Scrum Product Owner (CSPO)
+- Google Analytics Certified
+- Product Management Certificate - Stanford Continuing Studies
+
+ACHIEVEMENTS
+- Led product that generated $10M+ in additional annual revenue
+- Managed cross-functional teams of 20+ engineers, designers, and analysts
+- Featured speaker at ProductCon 2022: "Data-Driven Product Decisions"

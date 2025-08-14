@@ -1,0 +1,62 @@
+Jessica Chen
+Junior Developer
+jessica.chen@email.com
+(555) 876-5432
+321 Code Lane, Austin, TX 78701
+
+PROFESSIONAL SUMMARY
+Recent computer science graduate with internship experience and strong foundation in web development. Passionate about learning new technologies and contributing to innovative projects.
+
+EXPERIENCE
+
+Software Development Intern - IBM (Summer 2023)
+- Developed web applications using JavaScript, React, and Node.js
+- Participated in Agile development process with daily standups
+- Created unit tests achieving 85% code coverage
+- Collaborated with senior developers on REST API development
+- Technologies: JavaScript, React, Node.js, Express, MongoDB
+
+Web Development Intern - Local Tech Startup (Summer 2022)
+- Built responsive websites using HTML, CSS, and JavaScript
+- Integrated third-party APIs for payment processing
+- Assisted in database design and optimization
+- Technologies: HTML, CSS, JavaScript, PHP, MySQL
+
+Teaching Assistant - University Computer Science Department (2022-2023)
+- Assisted students with programming assignments in Java and Python
+- Conducted lab sessions for introductory programming courses
+- Graded assignments and provided constructive feedback
+
+EDUCATION
+Bachelor of Science in Computer Science - University of Texas at Austin (2023)
+- GPA: 3.5/4.0
+- Relevant Coursework: Data Structures, Algorithms, Software Engineering, Database Systems
+- Senior Project: "Personal Finance Management Web Application"
+
+SKILLS
+Programming Languages: JavaScript, Java, Python, HTML, CSS
+Frameworks: React, Node.js, Express.js
+Databases: MySQL, MongoDB, PostgreSQL
+Tools: Git, VS Code, IntelliJ IDEA, Postman
+Methodologies: Agile, Version Control, Unit Testing
+
+PROJECTS
+Personal Finance Tracker (2023)
+- Full-stack web application for expense tracking and budgeting
+- Built with React frontend and Node.js backend
+- Implemented user authentication and data visualization
+- GitHub: github.com/jchen/finance-tracker (150+ stars)
+
+Weather Dashboard (2022)
+- Responsive weather application using OpenWeatherMap API
+- Features location-based forecasts and historical data
+- Technologies: JavaScript, HTML/CSS, REST API integration
+
+CERTIFICATIONS
+- FreeCodeCamp Responsive Web Design Certification
+- Coursera JavaScript Algorithms and Data Structures Certificate
+
+ADDITIONAL INFORMATION
+- Volunteer coding instructor for Girls Who Code chapter
+- Active participant in local tech meetups and hackathons
+- Fluent in English, Mandarin, and Spanish

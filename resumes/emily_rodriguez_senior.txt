@@ -1,0 +1,58 @@
+Emily Rodriguez
+Senior Software Engineer
+emily.rodriguez@email.com
+(555) 789-0123
+456 Tech Drive, San Francisco, CA 94105
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 8+ years in full-stack development, specializing in Java enterprise applications and microservices architecture. Proven track record of leading technical teams and delivering scalable solutions.
+
+EXPERIENCE
+
+Senior Software Engineer - Google Inc. (2020-Present)
+- Led development of microservices platform serving 10M+ daily users
+- Architected and implemented RESTful APIs using Spring Boot and Java 11
+- Collaborated with cross-functional teams using Agile/Scrum methodologies
+- Mentored junior developers and conducted code reviews
+- Technologies: Java, Spring Boot, Kubernetes, Docker, PostgreSQL, Redis
+
+Software Engineer - Netflix (2018-2020)
+- Developed streaming recommendation engine using machine learning algorithms
+- Built scalable data processing pipelines handling petabytes of data
+- Implemented automated testing strategies reducing deployment time by 40%
+- Technologies: Java, Python, Apache Kafka, Elasticsearch, MySQL
+
+Software Developer - Startup Solutions (2016-2018)
+- Full-stack development of e-commerce platforms
+- Integrated payment gateways and third-party APIs
+- Implemented responsive web interfaces using React and JavaScript
+- Technologies: Java, Spring Framework, React, MongoDB, AWS
+
+EDUCATION
+Master of Science in Computer Science - Stanford University (2016)
+- GPA: 3.8/4.0
+- Focus: Distributed Systems and Machine Learning
+- Thesis: "Scalable Microservices Architecture for High-Traffic Applications"
+
+Bachelor of Science in Software Engineering - UC Berkeley (2014)
+- GPA: 3.6/4.0
+- Magna Cum Laude
+- President of Computer Science Student Association
+
+SKILLS
+Programming Languages: Java, Python, JavaScript, Scala, Go
+Frameworks: Spring Boot, Spring Framework, React, Angular, Django
+Databases: PostgreSQL, MySQL, MongoDB, Redis, Cassandra
+Cloud & DevOps: AWS, Google Cloud, Docker, Kubernetes, Jenkins, GitLab CI
+Methodologies: Agile, Scrum, TDD, Microservices Architecture
+Tools: Git, Maven, Gradle, IntelliJ IDEA, VS Code
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect - Professional
+- Oracle Certified Professional Java SE 11 Developer
+- Certified Scrum Master (CSM)
+
+ACHIEVEMENTS
+- Led team that won "Best Innovation Award" at Google Hackathon 2022
+- Open source contributor to Spring Boot framework (500+ stars on GitHub)
+- Speaker at JavaOne Conference 2021: "Building Resilient Microservices"

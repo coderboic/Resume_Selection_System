@@ -1,0 +1,56 @@
+David Park
+Data Scientist
+david.park@email.com
+(555) 234-5678
+789 Analytics Street, New York, NY 10001
+
+PROFESSIONAL SUMMARY
+Data scientist with 5 years of experience in machine learning, statistical analysis, and big data processing. Expertise in Python, R, and cloud-based analytics platforms.
+
+EXPERIENCE
+
+Senior Data Scientist - McKinsey & Company (2021-Present)
+- Developed predictive models for client optimization projects worth $50M+
+- Built machine learning pipelines using Python, TensorFlow, and Scikit-learn
+- Created interactive dashboards using Tableau and Power BI
+- Led data strategy workshops for Fortune 500 clients
+- Technologies: Python, R, SQL, TensorFlow, Tableau, AWS, Spark
+
+Data Scientist - Facebook (2019-2021)
+- Analyzed user engagement patterns for 2B+ active users
+- Implemented A/B testing frameworks for product feature validation
+- Developed recommendation algorithms improving user retention by 15%
+- Collaborated with product managers and engineers on data-driven decisions
+- Technologies: Python, SQL, Hive, Presto, Jupyter, Git
+
+Junior Data Analyst - Bloomberg (2018-2019)
+- Processed and analyzed financial market data
+- Created automated reporting systems reducing manual work by 60%
+- Built data visualization dashboards for trading desk teams
+- Technologies: Python, SQL, Excel, Matplotlib, Pandas
+
+EDUCATION
+Master of Science in Data Science - Columbia University (2018)
+- GPA: 3.9/4.0
+- Specialization: Machine Learning and Statistical Modeling
+- Capstone: "Deep Learning for Financial Time Series Prediction"
+
+Bachelor of Science in Mathematics - MIT (2016)
+- GPA: 3.7/4.0
+- Minor in Computer Science
+- Dean's List: 6 semesters
+
+SKILLS
+Programming: Python, R, SQL, Java, Scala
+Machine Learning: TensorFlow, PyTorch, Scikit-learn, XGBoost
+Data Analysis: Pandas, NumPy, SciPy, Matplotlib, Seaborn
+Databases: PostgreSQL, MySQL, MongoDB, Cassandra
+Big Data: Apache Spark, Hadoop, Kafka, Hive
+Cloud Platforms: AWS, Google Cloud, Azure
+Visualization: Tableau, Power BI, D3.js, Plotly
+Statistics: Hypothesis Testing, A/B Testing, Regression Analysis, Time Series
+
+CERTIFICATIONS
+- Google Cloud Professional Data Engineer
+- AWS Certified Big Data - Specialty
+- Tableau Desktop Certified Professional
